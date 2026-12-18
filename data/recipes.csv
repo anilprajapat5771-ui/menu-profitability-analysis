@@ -1,0 +1,109 @@
+item,ingredient,qty_per_portion
+Paneer Tikka,Paneer,0.18
+Paneer Tikka,Spice Mix,0.01
+Paneer Tikka,Cooking Oil,0.02
+Paneer Tikka,Onion,0.05
+Paneer Tikka,Consumables & Garnish,28
+Chicken Tikka,Chicken,0.25
+Chicken Tikka,Spice Mix,0.012
+Chicken Tikka,Cooking Oil,0.02
+Chicken Tikka,Onion,0.05
+Chicken Tikka,Consumables & Garnish,28
+Mushroom Galouti,Mushroom,0.2
+Mushroom Galouti,Spice Mix,0.012
+Mushroom Galouti,Butter,0.02
+Mushroom Galouti,Consumables & Garnish,28
+Mutton Seekh Kebab,Mutton,0.22
+Mutton Seekh Kebab,Spice Mix,0.012
+Mutton Seekh Kebab,Onion,0.04
+Mutton Seekh Kebab,Consumables & Garnish,28
+Veg Spring Roll,Mixed Veg,0.15
+Veg Spring Roll,Wheat Flour,0.05
+Veg Spring Roll,Cooking Oil,0.06
+Veg Spring Roll,Consumables & Garnish,28
+Cheese Nachos,Cheese,0.12
+Cheese Nachos,Wheat Flour,0.08
+Cheese Nachos,Tomato,0.05
+Cheese Nachos,Consumables & Garnish,28
+Butter Chicken,Chicken,0.28
+Butter Chicken,Butter,0.04
+Butter Chicken,Cream,0.05
+Butter Chicken,Tomato,0.12
+Butter Chicken,Spice Mix,0.01
+Butter Chicken,Consumables & Garnish,34
+Paneer Butter Masala,Paneer,0.2
+Paneer Butter Masala,Butter,0.04
+Paneer Butter Masala,Cream,0.05
+Paneer Butter Masala,Tomato,0.12
+Paneer Butter Masala,Spice Mix,0.01
+Paneer Butter Masala,Consumables & Garnish,34
+Dal Makhani,Dal,0.12
+Dal Makhani,Butter,0.03
+Dal Makhani,Cream,0.04
+Dal Makhani,Tomato,0.05
+Dal Makhani,Consumables & Garnish,34
+Mutton Rogan Josh,Mutton,0.28
+Mutton Rogan Josh,Onion,0.1
+Mutton Rogan Josh,Cooking Oil,0.04
+Mutton Rogan Josh,Spice Mix,0.015
+Mutton Rogan Josh,Consumables & Garnish,34
+Kadai Mushroom,Mushroom,0.25
+Kadai Mushroom,Onion,0.08
+Kadai Mushroom,Tomato,0.08
+Kadai Mushroom,Spice Mix,0.01
+Kadai Mushroom,Consumables & Garnish,34
+Mixed Veg Curry,Mixed Veg,0.25
+Mixed Veg Curry,Onion,0.06
+Mixed Veg Curry,Tomato,0.06
+Mixed Veg Curry,Cooking Oil,0.03
+Mixed Veg Curry,Consumables & Garnish,34
+Chicken Biryani,Chicken,0.2
+Chicken Biryani,Basmati Rice,0.18
+Chicken Biryani,Spice Mix,0.012
+Chicken Biryani,Cooking Oil,0.03
+Chicken Biryani,Consumables & Garnish,6
+Veg Biryani,Mixed Veg,0.18
+Veg Biryani,Basmati Rice,0.18
+Veg Biryani,Spice Mix,0.01
+Veg Biryani,Cooking Oil,0.03
+Veg Biryani,Consumables & Garnish,6
+Jeera Rice,Basmati Rice,0.16
+Jeera Rice,Butter,0.01
+Jeera Rice,Consumables & Garnish,6
+Butter Naan,Wheat Flour,0.09
+Butter Naan,Butter,0.012
+Butter Naan,Consumables & Garnish,4
+Garlic Naan,Wheat Flour,0.09
+Garlic Naan,Butter,0.015
+Garlic Naan,Consumables & Garnish,4
+Cheese Naan,Wheat Flour,0.09
+Cheese Naan,Cheese,0.06
+Cheese Naan,Consumables & Garnish,4
+Gulab Jamun,Milk,0.15
+Gulab Jamun,Sugar,0.06
+Gulab Jamun,Cooking Oil,0.03
+Gulab Jamun,Consumables & Garnish,18
+Rasmalai,Milk,0.25
+Rasmalai,Sugar,0.05
+Rasmalai,Consumables & Garnish,18
+Brownie with Ice Cream,Wheat Flour,0.04
+Brownie with Ice Cream,Butter,0.04
+Brownie with Ice Cream,Sugar,0.05
+Brownie with Ice Cream,Cream,0.06
+Brownie with Ice Cream,Consumables & Garnish,18
+Masala Chaas,Milk,0.2
+Masala Chaas,Spice Mix,0.003
+Masala Chaas,Consumables & Garnish,14
+Fresh Lime Soda,Mint & Lime,0.05
+Fresh Lime Soda,Soda,0.3
+Fresh Lime Soda,Sugar,0.02
+Fresh Lime Soda,Consumables & Garnish,14
+Cold Coffee,Coffee,0.015
+Cold Coffee,Milk,0.25
+Cold Coffee,Sugar,0.03
+Cold Coffee,Cream,0.03
+Cold Coffee,Consumables & Garnish,14
+Virgin Mojito,Mint & Lime,0.06
+Virgin Mojito,Soda,0.3
+Virgin Mojito,Sugar,0.03
+Virgin Mojito,Consumables & Garnish,14

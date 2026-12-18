@@ -1,0 +1,22 @@
+ingredient,unit,cost_per_unit,yield_pct
+Paneer,kg,380,0.9
+Chicken,kg,260,0.65
+Mutton,kg,780,0.6
+Basmati Rice,kg,110,0.95
+Wheat Flour,kg,38,0.95
+Butter,kg,520,0.95
+Cream,l,240,0.95
+Tomato,kg,40,0.8
+Onion,kg,35,0.8
+Cooking Oil,l,150,0.95
+Spice Mix,kg,600,0.95
+Dal,kg,130,0.95
+Cheese,kg,480,0.95
+Mixed Veg,kg,70,0.7
+Milk,l,62,0.95
+Sugar,kg,45,0.95
+Coffee,kg,1400,0.95
+Mint & Lime,kg,160,0.6
+Soda,l,40,0.95
+Mushroom,kg,220,0.75
+Consumables & Garnish,plate,1,0.95
