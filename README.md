@@ -4,6 +4,8 @@ Costs every dish on a restaurant menu from its recipe and calculates gross profi
 
 This is a public demo of an analysis I've run for a multi-outlet restaurant group, rebuilt on **synthetic data** (all items, costs and volumes are made up).
 
+![Menu engineering matrix](output/menu_engineering_matrix.png)
+
 ---
 
 ## 🎯 Business Problem
@@ -50,9 +52,9 @@ The menu has 25 items. Prices were set years ago, ingredient costs keep rising, 
 - **A 5% price rise on the 7 Plowhorses alone adds ~0.9% to total GP**, even assuming a 3% volume loss, without touching any Star.
 - **Veg Biryani is a hidden gem.** It earns 2× the category's average GP per plate but sells little, which makes it the best candidate for menu placement and upselling.
 
-## 📤 Outputs (`output/`, created when you run the script)
-- `menu_analysis.csv` / `.xlsx`: item-level costing, GP, class and recommended action, plus a category summary
-- `menu_engineering_matrix.png`: popularity vs. profitability quadrant chart (bubble size = total GP)
+## 📤 Outputs (`output/`)
+- `menu_analysis.csv` / `.xlsx` (created when you run the script): item-level costing, GP, class and recommended action, plus a category summary
+- `menu_engineering_matrix.png`: the chart above
 
 ## ▶️ How to Run
 ```bash
@@ -66,4 +68,4 @@ python menu_profitability.py --price-uplift 0.08
 Python · pandas · matplotlib · openpyxl
 
 ---
-**Author:** Anil Kumar · [LinkedIn](https://www.linkedin.com/in/anil-prajapat-56a885191)
+**Author:** Anil Kumar · [LinkedIn](https://www.linkedin.com/in/anil-prajapat-data)

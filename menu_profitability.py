@@ -101,16 +101,19 @@ def price_simulation(df, uplift, volume_drop=0.03):
 
 
 def chart(df, path):
-    colors = {"Star": "#2a9d8f", "Plowhorse": "#e9a23b", "Puzzle": "#5b8def", "Dog": "#e76f51"}
+    colors = {"Star": "#2a9d8f", "Plowhorse": "#f2b134", "Puzzle": "#5b8def", "Dog": "#d1495b"}
+    # nudge labels that would otherwise overlap
+    offsets = {"Paneer Tikka": (-66, 6), "Butter Chicken": (6, 7), "Mixed Veg Curry": (8, -1),
+               "Rasmalai": (6, 4), "Mushroom Galouti": (-30, 8)}
     fig, ax = plt.subplots(figsize=(11, 7))
     ax.axvline(1, color="#888", lw=1, ls="--")
     ax.axhline(1, color="#888", lw=1, ls="--")
     for cls, g in df.groupby("class"):
         ax.scatter(g["popularity_index"], g["profit_index"], s=g["total_gp"] / 2000,
-                   c=colors[cls], alpha=.8, label=cls, edgecolor="white", linewidth=.8)
+                   c=colors[cls], label=cls, edgecolor="white", linewidth=.8)
     for _, r in df.iterrows():
         ax.annotate(r["item"], (r["popularity_index"], r["profit_index"]),
-                    fontsize=7.5, xytext=(6, 3), textcoords="offset points", color="#333")
+                    fontsize=7.5, xytext=offsets.get(r["item"], (6, 3)), textcoords="offset points", color="#333")
     x_max, y_max = df["popularity_index"].max() * 1.1, df["profit_index"].max() * 1.1
     for x, y, label in [(1.02, y_max * .98, "STARS"), (x_max * .98, df["profit_index"].min() * .82, "PLOWHORSES"),
                         (0.02, y_max * .98, "PUZZLES"), (0.02, df["profit_index"].min() * .82, "DOGS")]:
@@ -126,7 +129,7 @@ def chart(df, path):
     handles = [plt.Line2D([], [], marker="o", ls="", color=c, markersize=9, label=k) for k, c in colors.items()]
     ax.legend(handles=handles, frameon=False, loc="upper right")
     fig.tight_layout()
-    fig.savefig(path, dpi=120)
+    fig.savefig(path, dpi=90)
     plt.close(fig)
 
 
